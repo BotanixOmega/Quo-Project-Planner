@@ -1,0 +1,32 @@
+# Quo - Professional Project Management for Solopreneurs
+
+Quo is a high-performance, minimalist project management platform designed specifically for solopreneurs and independent product developers. It focuses on reducing cognitive load through a clean, glassmorphic interface and the sophisticated Taoana Navy Scale color palette.
+
+## Core Keywords
+- Free Project Planner
+- Solopreneur Tools
+- Product Development Tracker
+- Minimalist Kanban Board
+- Milestone Management
+- Glassmorphic UI Design
+- Flow State Productivity
+
+## Key Features
+- **Dashboard**: High-level overview of daily tasks and upcoming milestones.
+- **Kanban Board**: intuitive task management with priority indicators.
+- **Milestones**: Vertical timeline for tracking critical path nodes and progress.
+- **Document Library**: Secure storage for blueprints, plans, and technical specifications.
+
+## Style Guide (Taoana Navy Scale)
+- Tint 4: #ADB8C4 (Lightest Tint) - High-contrast text on dark backgrounds.
+- KEY: #0D1B2A (Core Anchor) - Primary identity markers and headers.
+- Shade 4: #030608 (Absolute Deep) - Baseline surface for peak mental clarity.
+
+## Technical Specifications
+- Minimum 44x44px touch targets.
+- 14:1 contrast ratios.
+- 1.5x line-height for maximum readability.
+- Adaptive themes (Light/Dark).
+- WCAG 2.1 AA Compliant.
+
+2026 Quo v1.0 POWERED BY MO TAOANA

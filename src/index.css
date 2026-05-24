@@ -1,0 +1,82 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Outfit:wght@100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+
+@theme {
+  --font-sans: "Red Hat Display", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Taoana Navy Scale */
+  --color-quo-tint-4: #ADB8C4;
+  --color-quo-tint-3: #7C8B9C;
+  --color-quo-tint-2: #516275;
+  --color-quo-tint-1: #2B3E52;
+  --color-quo-key: #0D1B2A;
+  --color-quo-shade-1: #0A1621;
+  --color-quo-shade-2: #081119;
+  --color-quo-shade-3: #050B10;
+  --color-quo-shade-4: #030608;
+  
+  --color-quo-black: #121212;
+  --color-quo-white: #F8F9FA;
+
+  --quo-transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@layer base {
+  :root {
+    --font-scale: 1;
+  }
+
+  body {
+    @apply font-sans;
+    line-height: 1.5;
+    transition: var(--quo-transition);
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading tracking-tight;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply backdrop-blur-xl border border-quo-shade-1/40;
+    background: rgba(81, 98, 117, 0.4);
+  }
+  
+  .glass-dark {
+    @apply backdrop-blur-xl border border-quo-shade-1/20;
+    background: rgba(13, 27, 42, 0.6);
+  }
+
+  .touch-target {
+    @apply min-w-[44px] min-h-[44px] flex items-center justify-center;
+  }
+
+  .high-contrast-mode {
+    --color-quo-tint-4: #FFFFFF;
+    --color-quo-tint-3: #E2E8F0;
+    --color-quo-tint-2: #CBD5E1;
+    --color-quo-key: #000000;
+    --color-quo-black: #000000;
+    --color-quo-white: #F8FAFC;
+    --color-quo-shade-1: #111111;
+  }
+}
+
+.dark {
+  background-color: var(--color-quo-black);
+  color: var(--color-quo-white);
+}
+
+:root:not(.dark) {
+  background-color: var(--color-quo-white);
+  color: var(--color-quo-black);
+}
+
+.high-contrast .glass,
+.high-contrast .glass-dark {
+  @apply backdrop-blur-none border-2;
+  background: var(--color-quo-black);
+}
